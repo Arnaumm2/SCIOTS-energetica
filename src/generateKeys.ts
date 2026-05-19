@@ -1,4 +1,4 @@
-import { RsaPublicKey, RsaPrivateKey, generateKeyPair } from "rsa";
+import { RsaPublicKey, RsaPrivateKey, generateKeyPair } from "./rsa.js";
 
 const keypair = generateKeyPair(2048);
 export const publicKey = keypair.publicKey;
